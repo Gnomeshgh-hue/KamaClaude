@@ -6,7 +6,7 @@ requires = ["hatchling"]          # 构建时需要的后端包
 build-backend = "hatchling.build" # 使用 Hatchling 作为构建后端
 
 # ---- 项目元数据与运行时依赖（PEP 621）----
-# 实验
+# MY:实验
 [project] # 表示下面是项目的基本信息
 name = "KamaClaude" # 项目的名称
 version = "0.0.1" # 项目的版本号
